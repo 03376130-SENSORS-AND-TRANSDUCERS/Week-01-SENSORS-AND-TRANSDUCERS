@@ -49,7 +49,7 @@
 | **1. ชื่อรุ่น / เบอร์ชิปหลัก (IC Part No.)** |  ADXL345 (GY-291) |   MLX90614 (GY-906)  |   ACS712-05B  |
 | **2. โดเมนพลังงาน & บทบาท** *(Sensor/Actuator)*   |  กลศาสตร์ – วัดแรงสั่นสะเทือน  | ความร้อน – วัดอุณหภูมิด้วยอินฟราเรด | ไฟฟ้า/แม่เหล็ก – วัดกระแสไฟฟ้า  |
 | **3. แหล่งขายออนไลน์ (ชื่อร้าน + ลิงก์ + ราคา)** | ร้าน Shopee https://th.shp.ee/5PGMH36s 280บาท  | ร้าน Shopee https://th.shp.ee/ATWV2pvm 287บาท |ร้าน Shopee https://th.shp.ee/YxGKYTgm 36บาท                                   |
-| **4. แหล่ง Datasheet ตัวจริง (ผู้ผลิต + ลิงก์ PDF)** | Analog Devices [ADXL345 Datasheet](datasheets/ADXL345.pdf)  | Melexis [MLX90614 Datasheet](datasheets/MLX90614-Datasheet-Melexis.pdf) | Allegro MicroSystems [ACS712 Datasheet](datasheets/ACS712-Datasheet.pdf) |
+| **4. แหล่ง Datasheet ตัวจริง (ผู้ผลิต + ลิงก์ PDF)** | Analog Devices [\[ADXL345 Datasheet\](datasheets/ADXL345.pdf)](../../datasheets/ADXL345.pdf)  | Melexis [\[MLX90614 Datasheet\](datasheets/MLX90614-Datasheet-Melexis.pdf)](../../datasheets/MLX90614-Datasheet-Melexis.pdf) | Allegro MicroSystems [\[ACS712 Datasheet\](datasheets/ACS712-Datasheet.pdf)](../../datasheets/ACS712-Datasheet.pdf) |
 | **5. ช่วงการวัด (Measuring Range)**  | ±2g, ±4g, ±8g, ±16g | อุณหภูมิวัตถุ -70 ถึง 380°C |  ±5 A  |
 | **6. ความแม่นยำ / ความละเอียด (Accuracy / Res.)** | ความละเอียดสูงสุด 13-bit, 4 mg/LSB ในโหมด Full Resolution  |  ความแม่นยำ ±0.5°C, ความละเอียด 0.02°C | ความแม่นยำรวม 1.5% ที่ 25°C, Sensitivity 185 mV/A |
 | **7. แรงดันไฟเลี้ยง (`Vcc`) & สัญญาณขาออก (`Vout/Logic`)** | 2.0–3.6 V, Digital |รุ่น 3V หรือ 5V, Digital | 5 V, Analog |
